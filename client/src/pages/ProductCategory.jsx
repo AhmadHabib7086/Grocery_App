@@ -1,6 +1,7 @@
 import { categories } from "../assets/assets";
 import ProductCard from "../components/ProductCard";
-import { useAppContext } from "../context/appContext";
+//import { useAppContext } from "../context/appContext";
+import { useAppContext } from "../context/AppContext.jsx"
 import { useParams } from "react-router-dom";
 const ProductCategory = () => {
   const { products } = useAppContext();

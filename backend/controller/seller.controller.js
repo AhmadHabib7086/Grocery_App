@@ -8,7 +8,7 @@ export const sellerLogin = async (req, res) => {
       email === process.env.SELLER_EMAIL
     ) {
       const token = jwt.sign({ email }, process.env.JWT_SECRET, {
-        expiresIn: "7d",
+        expiresIn: "50d",
       });
       res.cookie("sellerToken", token, {
         httpOnly: true,

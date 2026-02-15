@@ -27,7 +27,7 @@ export const registerUser = async (req, res) => {
     });
     await user.save();
     const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET, {
-      expiresIn: "7d",
+      expiresIn: "50d",
     });
 
     res.cookie("token", token, {
@@ -76,7 +76,7 @@ export const loginUser = async (req, res) => {
         .json({ message: "Invalid credentials", success: false });
     }
     const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET, {
-      expiresIn: "7d",
+      expiresIn: "50d",
     });
     res.cookie("token", token, {
       httpOnly: true,
